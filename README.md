@@ -6,6 +6,8 @@
 
 Generate a CS2 character VMDL and fit a third-person body to CT weapon poses. After changing the skeleton, reopen the fitted VMDL and recalculate with the updated FBX or DMX.
 
+Majestic AutoVMDL Toolset is an independent, community-developed tool and is not affiliated with, endorsed by, or sponsored by Valve Corporation. Counter-Strike 2 and its associated assets belong to Valve Corporation and their respective owners.
+
 [Download the Windows build](https://github.com/MajesticPink/Majestic-AutoVMDL/releases) · [Report a bug](https://github.com/MajesticPink/Majestic-AutoVMDL/issues/new/choose) · [Lambda to CS2](https://github.com/MajesticPink/majestic-lambda-to-cs2-porting-toolset)
 
 ## Where it fits
